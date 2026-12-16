@@ -1,6 +1,6 @@
 # Multi-Hop SSH Test Automation Framework (5G gNodeB Topology)
 
-![Multi-Hop gNodeB Integration Tests](https://github.com)
+[![Multi-Hop gNodeB Integration Tests](https://github.com/Mauldenite/gnodeb-multihop-test-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/Mauldenite/gnodeb-multihop-test-framework/actions/workflows/ci.yml)
 
 A lightweight, containerized Python + `pytest` test automation framework demonstrating **nested `direct-tcpip` SSH tunneling** via Paramiko across isolated embedded Linux subsystems.
 
