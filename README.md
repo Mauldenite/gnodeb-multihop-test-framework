@@ -36,9 +36,9 @@ Modeled on real-world 5G mmWave Access Point (gNodeB) architectures where intern
 
 ## Prerequisites
 
-• Docker Engine with Compose v2 support
-• Python 3.10 or newer
-• Local Lab Credentials: Uses self-contained test keys and passwords meant strictly for local container runs.
+- Docker Engine with Compose v2 support
+- Python 3.10 or newer
+- Local Lab Credentials: Uses self-contained test keys and passwords meant strictly for local container runs.
 
 ## Quick Start
 
