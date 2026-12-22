@@ -34,6 +34,12 @@ Modeled on real-world 5G mmWave Access Point (gNodeB) architectures where intern
 - **Simulated 5G Telemetry Endpoints:** Container-mounted scripts (`cu_status.sh`, `du_phy_stats.sh`, `rc_radio_health.sh`) validate F1-C/NGAP control-plane state, PTP clock lock, and RF thermal thresholds.
 - **Validated AccessPoint (`ap.py`) Facade:** Exposes typed subsystem controllers (`ap.cu`, `ap.du`, `ap.rc`, `ap.jump`) over the multi-hop SSH clients, validating parameters before execution and parsing telemetry into immutable Python dataclasses.
 
+## Prerequisites
+
+• Docker Engine with Compose v2 support
+• Python 3.10 or newer
+• Local Lab Credentials: Uses self-contained test keys and passwords meant strictly for local container runs.
+
 ## Quick Start
 
 Run the entire lab (creates `.venv`, starts the 4 isolated Docker nodes, waits for `sshd` readiness, and executes `pytest`):
